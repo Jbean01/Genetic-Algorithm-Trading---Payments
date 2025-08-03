@@ -304,7 +304,6 @@
     )
   )
 )
-
 ;; Payment functions
 (define-public (deposit (amount uint))
   (let ((current-balance (default-to u0 (get balance (map-get? user-balances { user: tx-sender })))))
