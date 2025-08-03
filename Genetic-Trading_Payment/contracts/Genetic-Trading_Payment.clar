@@ -216,7 +216,6 @@
     )
   )
 )
-
 ;; Execute trade based on individual's strategy
 (define-public (execute-trade (individual-id uint) (market-price uint) (trade-amount uint))
   (let ((individual (unwrap! (map-get? individuals { id: individual-id }) ERR_INDIVIDUAL_NOT_FOUND))
