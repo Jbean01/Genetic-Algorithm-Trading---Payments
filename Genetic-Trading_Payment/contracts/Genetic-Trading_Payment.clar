@@ -185,7 +185,6 @@
         active: true
       }
     )
-    
     ;; Create trading strategy from chromosome
     (map-set trading-strategies
       { individual-id: individual-id }
