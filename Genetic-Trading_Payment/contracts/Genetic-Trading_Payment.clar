@@ -377,7 +377,6 @@
 (define-read-only (get-generation-best (generation uint))
   (map-get? generation-stats { generation: generation })
 )
-
 ;; Evolution cycle
 (define-public (evolve-generation)
   (begin
