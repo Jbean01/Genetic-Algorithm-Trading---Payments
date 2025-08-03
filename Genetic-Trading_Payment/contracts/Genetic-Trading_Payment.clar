@@ -260,7 +260,6 @@
     )
   )
 )
-
 ;; Genetic algorithm operations
 (define-public (crossover (parent1-id uint) (parent2-id uint))
   (let ((parent1 (unwrap! (map-get? individuals { id: parent1-id }) ERR_INDIVIDUAL_NOT_FOUND))
