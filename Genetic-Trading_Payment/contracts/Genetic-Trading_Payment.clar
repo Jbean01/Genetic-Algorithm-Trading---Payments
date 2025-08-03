@@ -200,7 +200,6 @@
     (+ acc u1)
   )
 )
-
 ;; Evaluate fitness for an individual
 (define-public (evaluate-fitness (individual-id uint) (market-data (list 10 uint)))
   (let ((individual (unwrap! (map-get? individuals { id: individual-id }) ERR_INDIVIDUAL_NOT_FOUND)))
